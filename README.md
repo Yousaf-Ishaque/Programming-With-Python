@@ -57,11 +57,15 @@ Test observations are mapped when their absolute deviation from a selected ideal
 
 ## 6. Database Structure
 
-The application creates an SQLite database containing the following tables:
+The application automatically creates an SQLite database named `assignment.db` using SQLAlchemy.
+
+The database contains the following three tables:
 
 - `training_data`: Stores the four training functions and their corresponding x-values.
-- `ideal_data`: Stores the 50 ideal functions and their corresponding x-values.
-- `test_data`: Stores the test observations and their mapping results.
+- `ideal_data`: Stores all 50 ideal functions and their corresponding x-values.
+- `test_data`: Stores the test observations, their mapping results, selected ideal functions, and corresponding deviations.
+
+The database is populated automatically when the application is executed.
 
 ## 7. Data Visualisation
 
