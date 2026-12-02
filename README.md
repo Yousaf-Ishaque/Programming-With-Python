@@ -88,27 +88,27 @@ The recorded final test execution completed successfully with 43 tests passing.
 
 ## 9. Running the Project
 
-1. Clone the repository:
+(i) Clone the repository:
 
    `git clone <repository-url>`
 
-2. Navigate to the project directory:
+(ii) Navigate to the project directory:
 
    `cd Programming-With-Python`
 
-3. Install the required dependencies:
+(iii) Install the required dependencies:
 
    `pip install -r requirements.txt`
 
-4. Execute the main application:
+(iv) Execute the main application:
 
    `python main.py`
 
-5. Run the unit tests:
+(v) Run the unit tests:
 
    `python -m unittest discover`
 
-6. Open the generated `visualizer.html` file in a web browser to view the visualisations.
+(vi) Open the generated `visualizer.html` file in a web browser to view the visualisations.
 
 ## 10. Version Control
 
