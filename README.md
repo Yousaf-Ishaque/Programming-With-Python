@@ -121,5 +121,5 @@ Course: DLMDSPWP01 – Programming with Python
 University: IU International University of Applied Sciences
 
 Instructor Name: Prof Rami Alkubaty
-Project Type: Written Assignment
 
+Project Type: Written Assignment
